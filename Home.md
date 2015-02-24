@@ -2,6 +2,12 @@ Bienvenue sur la page de documentation de [CAD-Killer](http://julien-noblet.gith
 
 ROADMAP:
 ========
+Base:
+-----
+- [ ] Ajout du Cadastre
+- [ ] Ajout du fond Google Map Sat
+- [ ] Overlay OSM
+
 Documentation:
 --------------
 - [ ] Chercher une adresse dans CAD-Killer
