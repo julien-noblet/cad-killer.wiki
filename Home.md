@@ -4,9 +4,10 @@ ROADMAP:
 ========
 Base:
 -----
-- [ ] Ajout du Cadastre
-- [ ] Ajout du fond Google Map Sat
+- [x] Ajout du Cadastre
+- [x] Ajout du fond Google Map Sat
 - [ ] Overlay OSM
+- [ ] Ajout d'un pop-up sur la souris lors du passage au dessus d'une rue, hameau, adresse ...
 
 Documentation:
 --------------
